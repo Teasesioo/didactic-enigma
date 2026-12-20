@@ -175,7 +175,7 @@ public final class BubbleManager implements Listener {
                 boosted++;
                 World world = bubble.position.getWorld();
                 if (world != null) {
-                    world.playSound(bubble.position, Sound.ENTITY_WIND_CHARGE_BURST, 1.3f, 1.5f);
+                   world.playSound(bubble.position, Sound.ENTITY_WIND_CHARGE_WIND_BURST, 1.3f, 1.5f);
                     world.spawnParticle(Particle.END_ROD, bubble.position, 22, 0.5, 0.5, 0.5, 0.08);
                 }
             }
